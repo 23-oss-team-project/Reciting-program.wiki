@@ -1,5 +1,9 @@
 # Reciting Program
 
+
+![image](https://github.com/23-oss-team-project/Reciting-program/assets/130740113/acccae77-f46c-494a-8bd9-cd3f1987f422)
+
+
 ### "복 있는 사람은 악인들의 꾀를 따르지 아니하며 죄인들의 길에 서지 아니하며 오만한 자들의 자리에 앉지 아니하고 오직 여호와의 율법을 즐거워하여 그의 율법을 주야로 묵상하는도다"
 
 
