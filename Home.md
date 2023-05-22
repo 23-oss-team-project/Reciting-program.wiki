@@ -11,7 +11,9 @@
 1. 기능
 
 * [서비스 상세](https://github.com/23-oss-team-project/Reciting-program/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%83%81%EC%84%B8)
+
 * [기능 구현] (https://github.com/23-oss-team-project/Reciting-program.wiki.git)   
+
 - 사용자 가이드
 
 
