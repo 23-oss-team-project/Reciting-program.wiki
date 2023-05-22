@@ -3,12 +3,12 @@
 ### "복 있는 사람은 악인들의 꾀를 따르지 아니하며 죄인들의 길에 서지 아니하며 오만한 자들의 자리에 앉지 아니하고 오직 여호와의 율법을 즐거워하여 그의 율법을 주야로 묵상하는도다"
 
 
-목차
+#목차
 
-# 0. home
+## 0. home
 
 
-# 1. 기능
+## 1. 기능
 
 * [서비스 상세](https://github.com/23-oss-team-project/Reciting-program/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%83%81%EC%84%B8)
 
@@ -17,7 +17,7 @@
 - 사용자 가이드
 
 
-# 2. 협업   
+## 2. 협업   
 
 * [개발일지](https://github.com/23-oss-team-project/Reciting-program/wiki/%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)   
 
