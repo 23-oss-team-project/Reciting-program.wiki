@@ -18,7 +18,7 @@
 
 * [기능 구현](https://github.com/23-oss-team-project/Reciting-program/wiki/%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84)
 
-- 사용자 가이드
+- [사용자 가이드] (https://github.com/23-oss-team-project/Reciting-program/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EA%B0%80%EC%9D%B4%EB%93%9C)
 
 
 ## 2. 협업   
