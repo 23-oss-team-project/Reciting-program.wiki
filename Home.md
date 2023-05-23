@@ -23,9 +23,9 @@
 
 ## 2. 협업   
 
-* [사용자 가이드](https://github.com/23-oss-team-project/Reciting-program/wiki/%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
+* [개발일지](https://github.com/23-oss-team-project/Reciting-program/wiki/%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
 
 
-[개발일지]()   
+[]()   
 
 3. 회고
