@@ -29,4 +29,3 @@
 
 * [프로젝트 참여자](https://github.com/23-oss-team-project/Reciting-program/wiki/%08%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%B0%B8%EC%97%AC%EC%9E%90)   
 
-3. 회고
