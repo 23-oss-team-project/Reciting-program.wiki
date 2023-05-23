@@ -26,6 +26,6 @@
 * [개발일지](https://github.com/23-oss-team-project/Reciting-program/wiki/%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
 
 
-[]()   
+[프로젝트 참여자](https://github.com/23-oss-team-project/Reciting-program.wiki.git)   
 
 3. 회고
